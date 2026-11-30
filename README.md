@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/HemenBhasin/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0013-roman-to-integer](https://github.com/HemenBhasin/LeetCode/tree/master/0013-roman-to-integer) |
 | [0041-first-missing-positive](https://github.com/HemenBhasin/LeetCode/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/HemenBhasin/LeetCode/tree/master/0049-group-anagrams) |
 | [0138-copy-list-with-random-pointer](https://github.com/HemenBhasin/LeetCode/tree/master/0138-copy-list-with-random-pointer) |
@@ -27,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/HemenBhasin/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0005-longest-palindromic-substring](https://github.com/HemenBhasin/LeetCode/tree/master/0005-longest-palindromic-substring) |
+| [0013-roman-to-integer](https://github.com/HemenBhasin/LeetCode/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/HemenBhasin/LeetCode/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/HemenBhasin/LeetCode/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/HemenBhasin/LeetCode/tree/master/0049-group-anagrams) |
@@ -179,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/HemenBhasin/LeetCode/tree/master/0002-add-two-numbers) |
+| [0013-roman-to-integer](https://github.com/HemenBhasin/LeetCode/tree/master/0013-roman-to-integer) |
 | [0050-powx-n](https://github.com/HemenBhasin/LeetCode/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/HemenBhasin/LeetCode/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/HemenBhasin/LeetCode/tree/master/0070-climbing-stairs) |
