@@ -189,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0070-climbing-stairs](https://github.com/HemenBhasin/LeetCode/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/HemenBhasin/LeetCode/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/HemenBhasin/LeetCode/tree/master/0202-happy-number) |
+| [0231-power-of-two](https://github.com/HemenBhasin/LeetCode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/HemenBhasin/LeetCode/tree/master/0268-missing-number) |
 ## Linked List
 |  |
@@ -223,6 +224,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0050-powx-n](https://github.com/HemenBhasin/LeetCode/tree/master/0050-powx-n) |
 | [0203-remove-linked-list-elements](https://github.com/HemenBhasin/LeetCode/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/HemenBhasin/LeetCode/tree/master/0206-reverse-linked-list) |
+| [0231-power-of-two](https://github.com/HemenBhasin/LeetCode/tree/master/0231-power-of-two) |
 | [0234-palindrome-linked-list](https://github.com/HemenBhasin/LeetCode/tree/master/0234-palindrome-linked-list) |
 ## Divide and Conquer
 |  |
@@ -257,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0191-number-of-1-bits](https://github.com/HemenBhasin/LeetCode/tree/master/0191-number-of-1-bits) |
+| [0231-power-of-two](https://github.com/HemenBhasin/LeetCode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/HemenBhasin/LeetCode/tree/master/0268-missing-number) |
 ## Memoization
 |  |
