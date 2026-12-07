@@ -193,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0202-happy-number](https://github.com/HemenBhasin/LeetCode/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/HemenBhasin/LeetCode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/HemenBhasin/LeetCode/tree/master/0268-missing-number) |
+| [1486-xor-operation-in-an-array](https://github.com/HemenBhasin/LeetCode/tree/master/1486-xor-operation-in-an-array) |
 ## Linked List
 |  |
 | ------- |
@@ -265,6 +266,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0231-power-of-two](https://github.com/HemenBhasin/LeetCode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/HemenBhasin/LeetCode/tree/master/0268-missing-number) |
 | [1018-binary-prefix-divisible-by-5](https://github.com/HemenBhasin/LeetCode/tree/master/1018-binary-prefix-divisible-by-5) |
+| [1486-xor-operation-in-an-array](https://github.com/HemenBhasin/LeetCode/tree/master/1486-xor-operation-in-an-array) |
 ## Memoization
 |  |
 | ------- |
