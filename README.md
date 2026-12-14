@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0350-intersection-of-two-arrays-ii](https://github.com/HemenBhasin/LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0383-ransom-note](https://github.com/HemenBhasin/LeetCode/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/HemenBhasin/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
+| [0389-find-the-difference](https://github.com/HemenBhasin/LeetCode/tree/master/0389-find-the-difference) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/HemenBhasin/LeetCode/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 | [1023-time-based-key-value-store](https://github.com/HemenBhasin/LeetCode/tree/master/1023-time-based-key-value-store) |
 ## String
@@ -41,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0344-reverse-string](https://github.com/HemenBhasin/LeetCode/tree/master/0344-reverse-string) |
 | [0383-ransom-note](https://github.com/HemenBhasin/LeetCode/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/HemenBhasin/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
+| [0389-find-the-difference](https://github.com/HemenBhasin/LeetCode/tree/master/0389-find-the-difference) |
 | [0392-is-subsequence](https://github.com/HemenBhasin/LeetCode/tree/master/0392-is-subsequence) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/HemenBhasin/LeetCode/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 | [0953-reverse-only-letters](https://github.com/HemenBhasin/LeetCode/tree/master/0953-reverse-only-letters) |
@@ -58,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0268-missing-number](https://github.com/HemenBhasin/LeetCode/tree/master/0268-missing-number) |
 | [0274-h-index](https://github.com/HemenBhasin/LeetCode/tree/master/0274-h-index) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/HemenBhasin/LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0389-find-the-difference](https://github.com/HemenBhasin/LeetCode/tree/master/0389-find-the-difference) |
 | [0414-third-maximum-number](https://github.com/HemenBhasin/LeetCode/tree/master/0414-third-maximum-number) |
 ## Array
 |  |
@@ -272,6 +275,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0191-number-of-1-bits](https://github.com/HemenBhasin/LeetCode/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/HemenBhasin/LeetCode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/HemenBhasin/LeetCode/tree/master/0268-missing-number) |
+| [0389-find-the-difference](https://github.com/HemenBhasin/LeetCode/tree/master/0389-find-the-difference) |
 | [1018-binary-prefix-divisible-by-5](https://github.com/HemenBhasin/LeetCode/tree/master/1018-binary-prefix-divisible-by-5) |
 | [1486-xor-operation-in-an-array](https://github.com/HemenBhasin/LeetCode/tree/master/1486-xor-operation-in-an-array) |
 ## Memoization
